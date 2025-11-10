@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Biblioteca_3.Consulta" BackgroundColor = "#D2B48C"
+             Title="Consulta">
+    <VerticalStackLayout Padding="20" Spacing="30">
+        <Label 
+            Text="Tipo de consulta"
+            FontSize="18"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <StackLayout HorizontalOptions="Center">
+            <RadioButton x:Name="rbAutor" Content="Autor" GroupName="Opciones" CheckedChanged="OnRadioButtonCheckedChanged"/>
+            <RadioButton x:Name="rbEditorial" Content="Editorial" GroupName="Opciones" CheckedChanged="OnRadioButtonCheckedChanged"/>
+        </StackLayout>
+
+        <Grid RowDefinitions="*,*" ColumnDefinitions="*,*,*" ColumnSpacing="20" RowSpacing="20">
+            <Label Text="Titulo" HorizontalOptions="CenterAndExpand" Grid.Row="0" Grid.Column="0" FontAttributes="Bold"/>
+            <Label Text="Autor" HorizontalOptions="CenterAndExpand" Grid.Row="0" Grid.Column="1" FontAttributes="Bold"/>
+            <Label Text="Editorial" HorizontalOptions="CenterAndExpand" Grid.Row="0" Grid.Column="2" FontAttributes="Bold"/>
+
+            <ListView x:Name="lvTitulo" ItemTapped ="lvTitulos_ItemTapped" Grid.Row="1" Grid.Column="0"/>
+            <ListView x:Name="lvAutorEditorial" ItemTapped ="lvAutores_ItemTapped" Grid.Row="1" Grid.Column="1"/>
+
+            <Image x:Name="ImagenPortada"
+                   WidthRequest="190" HeightRequest="190"
+                   Grid.Row="1" Grid.Column="2"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   Aspect="AspectFit"/>
+        </Grid>
+        
+    </VerticalStackLayout>
+</ContentPage>

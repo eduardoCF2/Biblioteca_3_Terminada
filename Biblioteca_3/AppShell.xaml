@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Biblioteca_3.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Biblioteca_3"
+    Shell.FlyoutBehavior="Disable"
+    Title="Biblioteca_3"
+    shell.BackgroundColor="D2B48C">
+
+    <TabBar>
+        <ShellContent
+            Title="Principal"
+            Icon="home.png"
+            ContentTemplate="{DataTemplate local:MainPage}" />
+        <ShellContent
+            Title="Alta"
+            ContentTemplate="{DataTemplate local:Alta}" />
+        <ShellContent
+            Title="Consulta"
+            ContentTemplate="{DataTemplate local:Consulta}" />
+    </TabBar>
+
+</Shell>
